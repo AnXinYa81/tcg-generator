@@ -10,11 +10,11 @@
 # Downloaded model shards (recreated and SHA-256 checked by pnpm prepare:models)
 card-web/public/imgly/
 
-# Local collaboration notes, progress logs and AI-assisted development documents
+# Local collaboration rules and development notes
 /AGENTS.md
 /docs/
-*.md
-!LICENSE.md
+/card-web/README.md
+/card-web/src/assets/samples/README.md
 
 # Local environment and secrets
 .env
