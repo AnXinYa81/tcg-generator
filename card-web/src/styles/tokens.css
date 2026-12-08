@@ -1,0 +1,35 @@
+/** 定义全站色彩、间距、圆角与动效令牌。 */
+:root {
+  color-scheme: light;
+  --ui-text: #112a33;
+  --ui-muted: #566972;
+  --ui-accent: #1461ff;
+  --ui-accent-hover: #084ee0;
+  --ui-line: #ccd0d0;
+  --ui-paper: #f5f3ef;
+  --ui-surface: #e9e6e2;
+  --ui-blue-soft: #b4ccfa;
+  --ui-focus: #1461ff;
+  --ui-success: #236942;
+  --ui-danger: #a52b2b;
+  --ink-900: #05060a;
+  --ink-800: #0a0d14;
+  --ink-700: #12161f;
+  --gold-100: #fffdf3;
+  --gold-300: #f3dc9a;
+  --gold-500: #c79a3c;
+  --gold-700: #7d5316;
+  --accent: #e0b562;
+  --danger: #e5534b;
+  --ok: #3fb950;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-1: 6px;
+  --radius-2: 10px;
+  --radius-3: 16px;
+  --ease-standard: cubic-bezier(.22, .61, .36, 1);
+}

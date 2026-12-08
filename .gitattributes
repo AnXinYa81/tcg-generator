@@ -1,0 +1,14 @@
+# Keep this Windows project in its configured CRLF text format.
+* text=auto eol=crlf
+
+# Binary assets must never be line-ending converted.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.svg text eol=crlf
+*.wasm binary
+*.onnx binary
+*.ort binary
